@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Cape Town",
+    "province": "Western Cape",
+    "type": ["Coastal City", "Urban", "Nature"],
+    "highlights": [
+      "Table Mountain",
+      "Robben Island",
+      "Cape Point",
+      "Camps Bay",
+      "Bo-Kaap",
+      "Kirstenbosch Gardens"
+    ],
+    "best_for": [
+      "Nature lovers",
+      "Culture enthusiasts",
+      "Beachgoers",
+      "Foodies"
+    ],
+    "description": "A world-famous city where mountains meet the sea. Cape Town offers stunning landscapes, diverse culture, rich history, and vibrant nightlife. Table Mountain and Robben Island are UNESCO sites."
+  },
+  {
+    "name": "Kruger National Park",
+    "province": ["Mpumalanga", "Limpopo"],
+    "type": ["Safari", "Nature Reserve"],
+    "highlights": ["Big Five", "Guided game drives", "Bush lodges"],
+    "best_for": ["Wildlife lovers", "Families", "Photographers"],
+    "description": "One of Africa’s largest and most famous game reserves, Kruger offers unparalleled wildlife experiences. You can self-drive or go on guided safaris to witness the Big Five in their natural habitat."
+  },
+  {
+    "name": "Drakensberg Mountains",
+    "province": ["KwaZulu-Natal", "Eastern Cape"],
+    "type": ["Mountain Range", "Hiking", "Nature"],
+    "highlights": [
+      "Amphitheatre",
+      "Tugela Falls",
+      "Royal Natal Park",
+      "San rock art"
+    ],
+    "best_for": ["Hikers", "Nature enthusiasts", "Adventure seekers"],
+    "description": "A UNESCO World Heritage Site, the Drakensberg is known for breathtaking peaks, dramatic cliffs, and ancient San rock paintings. Ideal for hiking and eco-tourism."
+  },
+  {
+    "name": "Garden Route",
+    "province": ["Western Cape", "Eastern Cape"],
+    "type": ["Coastal Route", "Nature", "Adventure"],
+    "highlights": [
+      "Knysna",
+      "Plettenberg Bay",
+      "Tsitsikamma Forest",
+      "Bloukrans Bridge"
+    ],
+    "best_for": ["Road-trippers", "Nature lovers", "Couples"],
+    "description": "A scenic stretch of coastline with charming towns, indigenous forests, lagoons, and adrenaline activities like bungee jumping and zip-lining. Great for road trips."
+  },
+  {
+    "name": "Blyde River Canyon",
+    "province": "Mpumalanga",
+    "type": ["Nature Reserve", "Canyon"],
+    "highlights": ["God’s Window", "Three Rondavels", "Bourke’s Luck Potholes"],
+    "best_for": ["Sightseeing", "Photographers", "Nature lovers"],
+    "description": "One of the largest canyons in the world, offering jaw-dropping views and geological wonders. Often combined with trips to Kruger Park."
+  },
+  {
+    "name": "Soweto",
+    "province": "Gauteng",
+    "type": ["Urban", "Cultural", "Historical"],
+    "highlights": [
+      "Vilakazi Street",
+      "Mandela House",
+      "Hector Pieterson Museum",
+      "Orlando Towers"
+    ],
+    "best_for": ["Culture buffs", "History lovers", "Township tourism"],
+    "description": "South Africa’s most famous township and a focal point of the anti-apartheid struggle. Soweto offers deep cultural experiences, street food, and vibrant township life."
+  },
+  {
+    "name": "Stellenbosch & Cape Winelands",
+    "province": "Western Cape",
+    "type": ["Wine Region", "Culinary", "Scenic"],
+    "highlights": [
+      "Wine farms",
+      "Dutch architecture",
+      "Fine dining",
+      "Wine tastings"
+    ],
+    "best_for": ["Wine lovers", "Foodies", "Couples"],
+    "description": "South Africa’s wine heartland. Beautiful vineyard landscapes, award-winning wines, and gourmet cuisine await in Stellenbosch, Franschhoek, and Paarl."
+  },
+  {
+    "name": "Durban",
+    "province": "KwaZulu-Natal",
+    "type": ["Coastal City", "Urban", "Beach"],
+    "highlights": [
+      "Golden Mile",
+      "uShaka Marine World",
+      "Zulu culture",
+      "Indian cuisine"
+    ],
+    "best_for": ["Beach lovers", "Foodies", "Families"],
+    "description": "A warm, vibrant city on the Indian Ocean with a blend of African, Indian, and colonial influences. Durban is known for its beaches, bunny chow, and cultural richness."
+  },
+  {
+    "name": "Wild Coast",
+    "province": "Eastern Cape",
+    "type": ["Remote Coastline", "Nature", "Culture"],
+    "highlights": [
+      "Coffee Bay",
+      "Hole in the Wall",
+      "Xhosa villages",
+      "Hiking trails"
+    ],
+    "best_for": ["Backpackers", "Nature lovers", "Cultural immersion"],
+    "description": "Untamed, rugged beauty and traditional Xhosa life define this lesser-known gem. Ideal for hiking, surfing, and those seeking off-the-beaten-path experiences."
+  },
+  {
+    "name": "Addo Elephant National Park",
+    "province": "Eastern Cape",
+    "type": ["Safari", "Nature Reserve"],
+    "highlights": ["Elephant herds", "Big Seven", "Malaria-free safaris"],
+    "best_for": ["Families", "Wildlife lovers", "First-time safari-goers"],
+    "description": "A great alternative to Kruger, especially for those traveling the Garden Route. Addo is famous for its large elephant herds and diverse wildlife in a malaria-free environment."
+  }
+]
